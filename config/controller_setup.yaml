@@ -1,0 +1,7 @@
+controllers:
+  active_controllers:
+    - fr3_arm_controller
+  inactive_controllers:
+    - torque_passthrough_controller
+    - gravity_compensation_example_controller
+  unused_controllers:
